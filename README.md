@@ -1,23 +1,27 @@
-﻿# Portfolio Template
+# Zeliha Tuncel - Portfolyo
 
-Adham Al-Rifaie is the original author of this React and Vite portfolio template.
+**Canlı site:** https://zelihatuncel.vercel.app
 
-[GitHub](https://github.com/AdhamAl-Rifaie) · [LinkedIn](https://www.linkedin.com/in/adham-elrefai-32a87b217/) · [Instagram](https://www.instagram.com/adhamalrifaie/) · [TikTok](https://www.tiktok.com/@adhamalrifaie)
+Projelerimi ve kendimi tanıttığım, Türkçe ve İngilizce kişisel web sitem.
+Tasarım şablonu: Adham Al-Rifaie
 
-## Credit the original author
+## Ana Sayfa
+<img width="480" height="218" alt="1798754444282" src="https://github.com/user-attachments/assets/1e8b6661-54e3-4e9b-85d5-794068617727" />
 
-If you use or adapt this template, credit Adham Al-Rifaie and link back to this repository in your README or site footer.
+<img width="480" height="220" alt="1798754445763" src="https://github.com/user-attachments/assets/8b5af5da-253d-48f2-9f42-dfba10068171" /> 
 
-## Run locally
 
-Use Node.js 22.12 or newer. Run `npm ci` and `npm run dev`. Run `npm run build` to generate the static site in `dist/`.
+## Hakkımda
+ <img width="480" height="222" alt="1798754445867" src="https://github.com/user-attachments/assets/a90c16bf-f051-40e8-acdb-fa81af7f24ff" />
 
-## Customize before publishing
 
-Modify the code and replace the sample content with your own resources and URLs.
+## Projeler
+<img width="480" height="217" alt="1798754445876" src="https://github.com/user-attachments/assets/b25a75ae-9d9c-4d78-9641-7972ee70decc" />
 
-- **About Me portrait.** Put your own image in `public/` and set `portrait` in `src/content.js` to its relative path, such as `./my-portrait.webp`. A tightly cropped portrait with a transparent or dark background works well for the dot effect in `src/DotPortrait.jsx`.
-- **Identity and contact.** Replace the sample name and description in `index.html`, `src/Artboard.jsx`, `src/main.jsx`, and `src/Dashboard.jsx`. Edit your biography in `src/About.jsx`, links in `src/creatorProfiles.js` and `src/main.jsx`, and email and GitHub in `src/content.js`.
-- **Work and documents.** Replace the sample projects, experience, and background in `src/content.js`. Put your own covers, screenshots, papers, certificates, and CV in `public/` and update the corresponding paths. Set `cv` to your own PDF path to show the download button.
-- **Services demo.** Update the project keys in `src/Services.jsx` and matching 800 × 450 screenshot coordinates in `src/swarm.js` to fit your own examples.
-- **Optional dashboard.** Set `email` in `src/content.js`, then run `npm run admin` to create your own password and `npm start` after building. Open `/dashboard` on the Node server. Keep dashboard data and uploads in a private directory outside the repo. You can set `PORTFOLIO_DATA_DIR` for both commands. The shipped template contains no account or data files.
+## Sertifikalar
+<img width="480" height="218" alt="1798754445633" src="https://github.com/user-attachments/assets/2a89e992-51db-459b-b151-dbe5ebf0ae41" />
+
+
+## İletişim
+<img width="480" height="220" alt="1798754445900" src="https://github.com/user-attachments/assets/3ac320cb-e799-4992-a892-6a6e51da9c31" />
+
