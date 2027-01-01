@@ -1,0 +1,19 @@
+/* Zeliha'nın düzeltmeleri */
+body { min-width: 0; }
+/* Experience bölümü yola taşındığı için iletişim bölümü yukarı binmesin */
+main + #contact { margin-top: 0; }
+.route-files { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 2px 0 0; }
+.route-files a { display: inline-flex; align-items: center; gap: 4px; color: var(--acid);
+  font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+/* Dar ekranlarda son bölüm sığsın */
+@media (max-width: 480px) {
+  footer h2 { font-size: 13.5vw; }
+  .email { font-size: 4.1vw; gap: 8px; }
+  .email .circle { width: 32px; height: 32px; flex: none; }
+}
+
+.lang-toggle { min-width: 40px; height: 40px; border: 1px solid #ffffff3d; border-radius: 99px; font-size: .75rem; font-weight: 700; color: #fff; }
+.lang-toggle:hover { border-color: var(--acid); }
+@media (max-width: 360px) { header .talk { display: none; } }
+.contact-period { flex: none; }
+html[lang="tr"] footer h2 { font-size: min(11.5vw, 27svh, 190px); }

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+tmp/
+*.log
+.env*
+.DS_Store
+
+.portfolio-template/
+admin.json
+entries.json
+
+.vercel
+
+yedek/
+*.mjs
