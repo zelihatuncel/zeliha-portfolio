@@ -5,6 +5,17 @@
 Projelerimi ve kendimi tanıttığım, Türkçe ve İngilizce kişisel web sitem.
 Tasarım şablonu: Adham Al-Rifaie
 
+## Teknolojiler
+
+React, Vite, Tailwind CSS, Three.js, Express
+
+## Çalıştırma
+
+```bash
+npm install
+npm run dev
+```
+
 ## Ana Sayfa
 <img width="480" height="218" alt="1798754444282" src="https://github.com/user-attachments/assets/1e8b6661-54e3-4e9b-85d5-794068617727" />
 
